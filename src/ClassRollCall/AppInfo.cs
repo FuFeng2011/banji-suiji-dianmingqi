@@ -8,7 +8,7 @@ namespace ClassRollCall
         public const string DisplayName = "班级随机点名器";
         public const string Author = "扶风";
 
-        public const string GitHubUrl = "https://github.com/FuFeng2011/ClassRollCall";
+        public const string GitHubUrl = "https://github.com/FuFeng2011/banji-suiji-dianmingqi";
 
         public static string Version
         {

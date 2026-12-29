@@ -67,7 +67,7 @@ namespace UiSnapshots
                 var items = Find<ItemsControl>(window, "RosterItemsControl");
                 var inputPanel = Find<StackPanel>(window, "RosterInputPanel");
 
-                Check(Find<TextBlock>(window, "VersionText").Text == "1.0.0", "visible test version");
+                Check(Find<TextBlock>(window, "VersionText").Text == "1.0.0", "visible test version: " + Find<TextBlock>(window, "VersionText").Text + " / " + AppInfo.Version);
                 Check(!window.AllowsTransparency, "main window uses an opaque native frame");
                 Check(window.FindName("ThemeLightRadio") == null && window.FindName("ThemeDarkRadio") == null && !FindVisualChildren<RadioButton>(window).Any(), "title bar offers no manual theme switch");
                 Check(count.Text == "0 人", "initial roster count");
@@ -90,7 +90,7 @@ namespace UiSnapshots
                     Check(Find<TextBlock>(dialog, "AuthorText").Text == "扶风", "About shows author Fond");
                     Check(AppInfo.Version == "1.0.0" && AppInfo.Author == "扶风", "About metadata matches build");
                     var repositoryLink = Find<Hyperlink>(dialog, "GitHubLink");
-                    Check(AppInfo.GitHubUrl == "https://github.com/FuFeng2011/ClassRollCall" && Find<TextBlock>(dialog, "GitHubPendingText").Visibility == Visibility.Collapsed && Find<TextBlock>(dialog, "GitHubLinkHost").Visibility == Visibility.Visible && repositoryLink.NavigateUri != null && repositoryLink.NavigateUri.AbsoluteUri == AppInfo.GitHubUrl && ((Run)repositoryLink.Inlines.FirstInline).Text == AppInfo.GitHubUrl, "About shows clickable public repository address");
+                    Check(AppInfo.GitHubUrl == "https://github.com/FuFeng2011/banji-suiji-dianmingqi" && Find<TextBlock>(dialog, "GitHubPendingText").Visibility == Visibility.Collapsed && Find<TextBlock>(dialog, "GitHubLinkHost").Visibility == Visibility.Visible && repositoryLink.NavigateUri != null && repositoryLink.NavigateUri.AbsoluteUri == AppInfo.GitHubUrl && ((Run)repositoryLink.Inlines.FirstInline).Text == AppInfo.GitHubUrl, "About shows clickable public repository address");
                     Save(dialog, "30-about.png");
                     Click(Find<Button>(dialog, "AboutCloseButton"));
                 });
