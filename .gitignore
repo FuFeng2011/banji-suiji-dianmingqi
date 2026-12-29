@@ -1,0 +1,17 @@
+/.tools/
+/.build-runtime/
+/.build-output/
+/dist/
+/bin/
+/obj/
+/src/**/bin/
+/src/**/obj/
+/tests/**/bin/
+/tests/**/obj/
+/tests/ui-output/
+/tools/icon-preview.png
+/DEVLOG.md
+*.lnk
+*.log
+*.user
+.vs/

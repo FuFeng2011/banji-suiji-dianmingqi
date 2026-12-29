@@ -1,0 +1,60 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Deep sea at night: abyssal blue surfaces, ice lettering, luminous tide. -->
+    <LinearGradientBrush x:Key="WindowBackdropBrush" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#07151F" Offset="0"/>
+        <GradientStop Color="#0B1D2A" Offset="1"/>
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="HeroBrush" StartPoint="0,0" EndPoint="0.95,1">
+        <GradientStop Color="#153442" Offset="0"/>
+        <GradientStop Color="#0E2836" Offset="0.52"/>
+        <GradientStop Color="#0B202D" Offset="1"/>
+    </LinearGradientBrush>
+    <RadialGradientBrush x:Key="WinnerHaloBrush" GradientOrigin="0.5,0.5" Center="0.5,0.5" RadiusX="0.5" RadiusY="0.5">
+        <GradientStop Color="#6638D8D0" Offset="0"/>
+        <GradientStop Color="#2438D8D0" Offset="0.54"/>
+        <GradientStop Color="#0038D8D0" Offset="1"/>
+    </RadialGradientBrush>
+    <RadialGradientBrush x:Key="AmbientGlowBrush" GradientOrigin="0.5,0.5" Center="0.5,0.5" RadiusX="0.5" RadiusY="0.5">
+        <GradientStop Color="#4A1B9CAB" Offset="0"/>
+        <GradientStop Color="#181B9CAB" Offset="0.55"/>
+        <GradientStop Color="#001B9CAB" Offset="1"/>
+    </RadialGradientBrush>
+    <SolidColorBrush x:Key="SidebarBrush" Color="#0B1E2B"/>
+    <SolidColorBrush x:Key="SurfaceBrush" Color="#102534"/>
+    <SolidColorBrush x:Key="SurfaceAltBrush" Color="#0B1B28"/>
+    <SolidColorBrush x:Key="SurfaceHoverBrush" Color="#163547"/>
+    <SolidColorBrush x:Key="SurfacePressedBrush" Color="#1D4255"/>
+    <SolidColorBrush x:Key="BorderBrush" Color="#254556"/>
+    <SolidColorBrush x:Key="BorderSubtleBrush" Color="#183243"/>
+    <SolidColorBrush x:Key="BorderStrongBrush" Color="#3A5D70"/>
+    <SolidColorBrush x:Key="TextPrimaryBrush" Color="#F1F8FA"/>
+    <SolidColorBrush x:Key="TextSecondaryBrush" Color="#B2CAD4"/>
+    <SolidColorBrush x:Key="TextMutedBrush" Color="#8DA7B4"/>
+    <SolidColorBrush x:Key="AccentBrush" Color="#67E3DA"/>
+    <SolidColorBrush x:Key="AccentHoverBrush" Color="#88F0E8"/>
+    <SolidColorBrush x:Key="AccentPressedBrush" Color="#4DD0C8"/>
+    <SolidColorBrush x:Key="AccentTextBrush" Color="#73E6DE"/>
+    <SolidColorBrush x:Key="AccentSoftBrush" Color="#153C46"/>
+    <SolidColorBrush x:Key="AccentSoftHoverBrush" Color="#1B4A55"/>
+    <SolidColorBrush x:Key="OnAccentBrush" Color="#042226"/>
+    <SolidColorBrush x:Key="FocusBrush" Color="#88F0E8"/>
+    <SolidColorBrush x:Key="GlowBrush" Color="#AA67E3DA"/>
+    <SolidColorBrush x:Key="DangerBrush" Color="#FF9AA8"/>
+    <SolidColorBrush x:Key="DangerSoftBrush" Color="#3A1D28"/>
+    <SolidColorBrush x:Key="DangerFillBrush" Color="#FF9DAA"/>
+    <SolidColorBrush x:Key="DangerFillHoverBrush" Color="#FFBAC2"/>
+    <SolidColorBrush x:Key="DangerFillPressedBrush" Color="#E98897"/>
+    <SolidColorBrush x:Key="OnDangerBrush" Color="#3A0D19"/>
+    <SolidColorBrush x:Key="SuccessBrush" Color="#6FE0B0"/>
+    <SolidColorBrush x:Key="SuccessSoftBrush" Color="#123B35"/>
+    <SolidColorBrush x:Key="SwitchKnobBrush" Color="#042226"/>
+    <SolidColorBrush x:Key="TooltipBackgroundBrush" Color="#E5F2F5"/>
+    <SolidColorBrush x:Key="TooltipForegroundBrush" Color="#081722"/>
+    <DropShadowEffect x:Key="CardShadowEffect" Color="#B000060B" BlurRadius="32" ShadowDepth="12" Direction="270" Opacity="0.52"/>
+    <DropShadowEffect x:Key="ControlShadowEffect" Color="#A0000710" BlurRadius="12" ShadowDepth="3" Direction="270" Opacity="0.42"/>
+    <DropShadowEffect x:Key="PrimaryShadowEffect" Color="#5539CFC8" BlurRadius="22" ShadowDepth="6" Direction="270" Opacity="0.28"/>
+    <DropShadowEffect x:Key="StopShadowEffect" Color="#55FF8D9E" BlurRadius="20" ShadowDepth="6" Direction="270" Opacity="0.20"/>
+    <DropShadowEffect x:Key="HoverGlowEffect" Color="#67E3DA" BlurRadius="16" ShadowDepth="0" Direction="270" Opacity="0.70"/>
+    <DropShadowEffect x:Key="FocusGlowEffect" Color="#67E3DA" BlurRadius="11" ShadowDepth="0" Direction="270" Opacity="0.42"/>
+</ResourceDictionary>
