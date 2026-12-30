@@ -1,6 +1,6 @@
-﻿; MITNC-1.1, Copyright (c) 2026 扶风
+﻿; MITNC-1.0 (MIT + No Claude), Copyright (c) 2026 扶风
 #define AppName "班级随机点名器"
-#define AppVersion "1.0.0"
+#define AppVersion "1.0.1"
 #ifndef SourceRoot
 #define SourceRoot "."
 #endif

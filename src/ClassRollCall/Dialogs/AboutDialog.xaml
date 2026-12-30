@@ -20,7 +20,7 @@
                 <Image Source="pack://application:,,,/ClassRollCall;component/Assets/AppMark.png" Width="88" Height="88" HorizontalAlignment="Center" RenderOptions.BitmapScalingMode="HighQuality"/>
                 <TextBlock x:Name="ProductNameText" Text="班级随机点名器" FontSize="26" FontWeight="Bold" Foreground="{DynamicResource TextPrimaryBrush}" HorizontalAlignment="Center" Margin="0,14,0,0"/>
                 <Border Background="{DynamicResource AccentSoftBrush}" CornerRadius="11" Padding="12,5" HorizontalAlignment="Center" Margin="0,10,0,0">
-                    <TextBlock x:Name="AboutVersionText" Text="版本 1.0.0" FontSize="13" FontWeight="SemiBold" Foreground="{DynamicResource AccentTextBrush}"/>
+                    <TextBlock x:Name="AboutVersionText" Text="版本 1.0.1" FontSize="13" FontWeight="SemiBold" Foreground="{DynamicResource AccentTextBrush}"/>
                 </Border>
             </StackPanel>
 

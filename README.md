@@ -16,9 +16,9 @@
 
 ## 授权
 
-本项目采用 **MITNC-1.1（MIT + No Capture License）**，完整条款见 [LICENSE](LICENSE)。
+本项目采用 **MITNC-1.0（MIT + No Claude License）**，完整条款见 [LICENSE](LICENSE)。
 
-MITNC-1.1 是源可用授权，不是 OSI 认定的开源许可证；其中 NC 指 No Capture（限制特定 AI 抓取与封闭行为），并非非商业用途限制。非排除方可以自由使用、修改、分发和商用，但须保留版权与许可声明。
+MITNC-1.0 的 NC 明确指 No Claude：排除 Anthropic, PBC 及其关联主体与 Claude 相关系统，不限制普通商用。非排除方可以自由使用、修改、分发和商用，但须保留版权与许可声明。
 
 HandyControl 3.5.1 由 HandyOrg 提供，按其项目许可证随二进制依赖分发；.NET Framework 4.8 运行库由 Microsoft 提供，安装器仅在用户电脑上尚未安装时静默部署官方离线包。
 

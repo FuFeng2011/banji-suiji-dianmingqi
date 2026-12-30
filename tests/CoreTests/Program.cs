@@ -212,6 +212,20 @@ namespace CoreTests
                 Equal(0, never, "zero-probability name is never picked");
                 Equal(true, low > trials * 0.23 && low < trials * 0.27, "one-quarter probability observed within tolerance: " + low);
                 Equal(true, high > trials * 0.73 && high < trials * 0.77, "three-quarter probability observed within tolerance: " + high);
+
+                var equal = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase) { { "甲", 100 }, { "乙", 100 }, { "丙", 100 } };
+                int firstEqual = 0, secondEqual = 0, thirdEqual = 0;
+                const int equalTrials = 120000;
+                for (int i = 0; i < equalTrials; i++)
+                {
+                    string name = WeightedPicker.Pick(candidates, equal, random).Name;
+                    if (name == "甲") firstEqual++;
+                    else if (name == "乙") secondEqual++;
+                    else thirdEqual++;
+                }
+                Equal(true, firstEqual > equalTrials * 0.315 && firstEqual < equalTrials * 0.352, "equal first share: " + firstEqual);
+                Equal(true, secondEqual > equalTrials * 0.315 && secondEqual < equalTrials * 0.352, "equal second share: " + secondEqual);
+                Equal(true, thirdEqual > equalTrials * 0.315 && thirdEqual < equalTrials * 0.352, "equal third share: " + thirdEqual);
             }
         }
 
